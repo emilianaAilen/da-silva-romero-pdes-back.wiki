@@ -2,7 +2,8 @@
 
 ### Diagrama de clases
 
-![asesorDeCompras-UML drawio (2)](https://github.com/user-attachments/assets/dc7ced65-af2a-4f3f-9e9b-43bfe2ba44e6)
+![asesorDeCompras-UML](https://github.com/user-attachments/assets/cef1cc86-8b14-4942-af8d-ada66ba54f2d)
+
 
 ### MER
 
